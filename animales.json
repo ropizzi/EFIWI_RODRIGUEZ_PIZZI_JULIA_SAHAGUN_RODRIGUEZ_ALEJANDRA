@@ -1,0 +1,594 @@
+[
+  {
+    "id": "animal1",
+    "nombre": "Orangután de Borneo",
+    "nombre_cientifico": "Pongo pygmaeus",
+    "categoria": "Mamíferos",
+    "frase": "El gran arquitecto de la copa de los árboles",
+    "foto": "img/animal1.jpg",
+    "habitat": "habitat1",
+    "dieta": "Frugívora: frutas, hojas, corteza e insectos",
+    "esperanza_vida": "35-45 años",
+    "peso": "Machos 50-90 kg; hembras 30-50 kg",
+    "estado_conservacion": "Peligro crítico",
+    "destacado": false,
+    "descripcion": {
+      "caracteristicas_fisicas": "Pelaje rojizo y largo, brazos muy largos (hasta más de 2 m de envergadura) y los machos adultos desarrollan grandes almohadillas en las mejillas.",
+      "comportamiento": "Es solitario y casi arborícola. Se desplaza por las copas de los árboles y descansa en nidos que construye con ramas.",
+      "particularidades": "Es uno de los primates más inteligentes: usa herramientas sencillas y aprende de otros individuos.",
+      "caracteristicas_especiales": "Su nombre procede del malayo y significa «persona del bosque»."
+    },
+    "ubicacion": {
+      "zona": "Isla de Borneo, Sudeste Asiático",
+      "lat": 1.0,
+      "lon": 114.0
+    },
+    "info_habitat": "Vive en las selvas tropicales y los bosques de turberas de Borneo, donde encuentra fruta durante todo el año.",
+    "galeria": [
+      "img/animal1_1.jpg",
+      "img/animal1_2.jpg",
+      "img/animal1_3.jpg"
+    ],
+    "curiosidades": [
+      "Construye un nuevo nido para dormir cada noche.",
+      "Las crías permanecen con su madre hasta los 6-8 años, uno de los periodos de crianza más largos entre los mamíferos."
+    ],
+    "amenazas": "Deforestación para plantaciones de palma aceitera, incendios forestales y caza ilegal.",
+    "medidas": "Protección de bosques, centros de rescate y rehabilitación y reintroducción de ejemplares en la selva."
+  },
+  {
+    "id": "animal2",
+    "nombre": "Dragón de Komodo",
+    "nombre_cientifico": "Varanus komodoensis",
+    "categoria": "Reptiles",
+    "frase": "El mayor lagarto del mundo",
+    "foto": "img/animal2.jpg",
+    "habitat": "habitat3",
+    "dieta": "Carnívora: ciervos, jabalíes y carroña",
+    "esperanza_vida": "Unos 30 años",
+    "peso": "70-90 kg de media",
+    "estado_conservacion": "En peligro",
+    "destacado": true,
+    "descripcion": {
+      "caracteristicas_fisicas": "Puede superar los 2,5 m de longitud. Tiene la piel gruesa y escamosa, cola potente y garras fuertes.",
+      "comportamiento": "Es un cazador paciente que acecha a sus presas y las muerde. Puede nadar y correr en distancias cortas.",
+      "particularidades": "Es el lagarto más grande que existe y un superdepredador en las islas donde vive.",
+      "caracteristicas_especiales": "Posee glándulas venenosas que dificultan la coagulación de la sangre de sus presas."
+    },
+    "ubicacion": {
+      "zona": "Islas de Komodo, Rinca y Flores (Indonesia)",
+      "lat": -8.55,
+      "lon": 119.49
+    },
+    "info_habitat": "Habita en sabanas secas, colinas rocosas y bosques tropicales abiertos de unas pocas islas indonesias.",
+    "galeria": [
+      "img/animal2_1.jpg",
+      "img/animal2_2.jpg",
+      "img/animal2_3.jpg"
+    ],
+    "curiosidades": [
+      "Su lengua bífida detecta carroña a varios kilómetros de distancia.",
+      "En algunos casos las hembras se han reproducido sin macho (partenogénesis)."
+    ],
+    "amenazas": "Pérdida de hábitat, reducción de sus presas, cambio climático y turismo mal gestionado.",
+    "medidas": "Parque Nacional de Komodo, control del turismo y programas de seguimiento científico."
+  },
+  {
+    "id": "animal3",
+    "nombre": "Kakapo",
+    "nombre_cientifico": "Strigops habroptilus",
+    "categoria": "Aves",
+    "frase": "El loro nocturno que no sabe volar",
+    "foto": "img/animal3.jpg",
+    "habitat": "habitat6",
+    "dieta": "Herbívora: frutos, semillas, hojas y raíces",
+    "esperanza_vida": "60-90 años",
+    "peso": "1-4 kg",
+    "estado_conservacion": "Peligro crítico",
+    "destacado": false,
+    "descripcion": {
+      "caracteristicas_fisicas": "Plumaje verde musgo moteado de amarillo, cara redondeada con plumas que recuerdan a un búho y alas cortas.",
+      "comportamiento": "Es nocturno y terrestre. De día se camufla entre la vegetación y de noche busca alimento caminando.",
+      "particularidades": "Es el único loro del mundo que no vuela y el más pesado de todos.",
+      "caracteristicas_especiales": "Los machos emiten un sonido grave y profundo para atraer a las hembras."
+    },
+    "ubicacion": {
+      "zona": "Islas del sur de Nueva Zelanda",
+      "lat": -46.77,
+      "lon": 167.64
+    },
+    "info_habitat": "Vive en bosques templados húmedos y matorrales de islas libres de depredadores introducidos.",
+    "galeria": [
+      "img/animal3_1.jpg",
+      "img/animal3_2.jpg",
+      "img/animal3_3.jpg"
+    ],
+    "curiosidades": [
+      "Solo se reproduce cuando los árboles rimu dan frutos, cada 2-4 años.",
+      "Es una de las aves más longevas del planeta."
+    ],
+    "amenazas": "Depredadores introducidos (gatos, armiños, ratas), baja natalidad y muy poca diversidad genética.",
+    "medidas": "Vigilancia individual de cada ejemplar, traslado a islas protegidas y cría asistida de pollos."
+  },
+  {
+    "id": "animal4",
+    "nombre": "Rana venenosa dorada",
+    "nombre_cientifico": "Phyllobates terribilis",
+    "categoria": "Anfibios",
+    "frase": "La diminuta rana capaz de envenenar a varias personas",
+    "foto": "img/animal4.jpg",
+    "habitat": "habitat1",
+    "dieta": "Insectívora: hormigas, escarabajos y termitas",
+    "esperanza_vida": "5-10 años",
+    "peso": "Menos de 30 g (unos 5 cm)",
+    "estado_conservacion": "En peligro",
+    "destacado": true,
+    "descripcion": {
+      "caracteristicas_fisicas": "De color amarillo dorado intenso, piel lisa y brillante y dedos con pequeñas almohadillas adhesivas.",
+      "comportamiento": "Es diurna y vive en el suelo húmedo de la selva. Los machos cuidan los huevos y llevan a los renacuajos en la espalda.",
+      "particularidades": "Es una de las especies de vertebrados más venenosas del planeta.",
+      "caracteristicas_especiales": "Su color llamativo advierte a los depredadores de que es tóxica."
+    },
+    "ubicacion": {
+      "zona": "Costa pacífica de Colombia",
+      "lat": 2.9,
+      "lon": -77.3
+    },
+    "info_habitat": "Vive en selvas tropicales muy húmedas y lluviosas, cerca de arroyos y hojarasca.",
+    "galeria": [
+      "img/animal4_1.jpg",
+      "img/animal4_2.jpg",
+      "img/animal4_3.jpg"
+    ],
+    "curiosidades": [
+      "Su veneno procede de los insectos que come: en cautividad pierde la toxicidad.",
+      "Los pueblos emberá untaban con su veneno las puntas de los dardos de sus cerbatanas."
+    ],
+    "amenazas": "Deforestación, minería ilegal, contaminación de las aguas y enfermedades como la quitridiomicosis.",
+    "medidas": "Protección de la selva del Chocó, reservas locales y programas de cría en cautividad."
+  },
+  {
+    "id": "animal5",
+    "nombre": "Oso polar",
+    "nombre_cientifico": "Ursus maritimus",
+    "categoria": "Mamíferos",
+    "frase": "El rey del Ártico",
+    "foto": "img/animal5.jpg",
+    "habitat": "habitat4",
+    "dieta": "Carnívora: principalmente focas",
+    "esperanza_vida": "20-25 años",
+    "peso": "Machos 350-700 kg; hembras 150-300 kg",
+    "estado_conservacion": "Vulnerable",
+    "destacado": false,
+    "descripcion": {
+      "caracteristicas_fisicas": "Cuerpo robusto, cuello largo, patas grandes con garras y un pelaje denso que parece blanco.",
+      "comportamiento": "Es solitario y pasa gran parte del año sobre el hielo marino cazando focas junto a los agujeros de respiración.",
+      "particularidades": "Es el mayor carnívoro terrestre del planeta.",
+      "caracteristicas_especiales": "Su piel es negra y su pelo es transparente y hueco, lo que le ayuda a conservar el calor."
+    },
+    "ubicacion": {
+      "zona": "Ártico (Canadá, Groenlandia, Noruega, Alaska y Rusia)",
+      "lat": 74.0,
+      "lon": -95.0
+    },
+    "info_habitat": "Vive sobre el hielo marino y las costas del océano Ártico, donde las temperaturas son muy bajas.",
+    "galeria": [
+      "img/animal5_1.jpg",
+      "img/animal5_2.jpg",
+      "img/animal5_3.jpg"
+    ],
+    "curiosidades": [
+      "Puede nadar durante decenas de kilómetros e incluso más sin parar.",
+      "Su olfato le permite detectar una foca a más de un kilómetro."
+    ],
+    "amenazas": "Pérdida del hielo marino por el cambio climático, contaminación y actividad industrial.",
+    "medidas": "Acuerdos internacionales de protección, reservas en el Ártico y reducción de emisiones."
+  },
+  {
+    "id": "animal6",
+    "nombre": "Tortuga carey",
+    "nombre_cientifico": "Eretmochelys imbricata",
+    "categoria": "Reptiles",
+    "frase": "La tortuga del caparazón de ámbar",
+    "foto": "img/animal6.jpg",
+    "habitat": "habitat5",
+    "dieta": "Omnívora: sobre todo esponjas marinas",
+    "esperanza_vida": "30-50 años",
+    "peso": "45-70 kg",
+    "estado_conservacion": "Peligro crítico",
+    "destacado": false,
+    "descripcion": {
+      "caracteristicas_fisicas": "Caparazón en forma de corazón con escudos superpuestos de tonos ámbar y marrón, y pico puntiagudo parecido al de un ave.",
+      "comportamiento": "Pasa la vida en arrecifes tropicales. Las hembras regresan a la playa donde nacieron para poner sus huevos.",
+      "particularidades": "Contribuye a la salud de los arrecifes controlando las esponjas.",
+      "caracteristicas_especiales": "Es una de las pocas especies de reptiles que emiten biofluorescencia."
+    },
+    "ubicacion": {
+      "zona": "Arrecifes tropicales del Caribe y del Indo-Pacífico",
+      "lat": 18.0,
+      "lon": -77.0
+    },
+    "info_habitat": "Habita en arrecifes de coral y aguas poco profundas, y anida en playas tranquilas de zonas tropicales.",
+    "galeria": [
+      "img/animal6_1.jpg",
+      "img/animal6_2.jpg",
+      "img/animal6_3.jpg"
+    ],
+    "curiosidades": [
+      "Se alimenta de esponjas que son tóxicas para otros animales.",
+      "Hace unos años se descubrió que su caparazón brilla con luz azul."
+    ],
+    "amenazas": "Comercio ilegal de caparazón, pérdida de playas de anidación, capturas accidentales y degradación de los arrecifes.",
+    "medidas": "Prohibición internacional del comercio, protección de playas y viveros de nidos."
+  },
+  {
+    "id": "animal7",
+    "nombre": "Pingüino emperador",
+    "nombre_cientifico": "Aptenodytes forsteri",
+    "categoria": "Aves",
+    "frase": "El más alto y resistente de los pingüinos",
+    "foto": "img/animal7.jpg",
+    "habitat": "habitat4",
+    "dieta": "Piscívora: peces, calamares y krill",
+    "esperanza_vida": "15-20 años",
+    "peso": "22-45 kg",
+    "estado_conservacion": "Casi amenazada",
+    "destacado": false,
+    "descripcion": {
+      "caracteristicas_fisicas": "Es el pingüino más grande, de hasta 1,2 m de altura, con plumaje negro, pecho blanco y manchas amarillas en el cuello.",
+      "comportamiento": "Vive en colonias numerosas. Para resistir el frío se agrupan formando grandes círculos y rotan de posición.",
+      "particularidades": "Es la única especie de pingüino que se reproduce durante el invierno antártico.",
+      "caracteristicas_especiales": "Los machos incuban el huevo sobre sus patas durante dos meses sin comer."
+    },
+    "ubicacion": {
+      "zona": "Antártida",
+      "lat": -77.5,
+      "lon": 169.3
+    },
+    "info_habitat": "Vive sobre el hielo marino y las plataformas heladas de la Antártida, con temperaturas extremas.",
+    "galeria": [
+      "img/animal7_1.jpg",
+      "img/animal7_2.jpg",
+      "img/animal7_3.jpg"
+    ],
+    "curiosidades": [
+      "Puede bucear a más de 500 metros de profundidad.",
+      "Los machos pierden gran parte de su peso mientras incuban el huevo."
+    ],
+    "amenazas": "Cambio climático y pérdida del hielo marino, pesca de krill y turismo.",
+    "medidas": "Zonas marinas protegidas en la Antártida y vigilancia de colonias por satélite."
+  },
+  {
+    "id": "animal8",
+    "nombre": "Salamandra gigante china",
+    "nombre_cientifico": "Andrias davidianus",
+    "categoria": "Anfibios",
+    "frase": "El anfibio más grande del mundo",
+    "foto": "img/animal8.jpg",
+    "habitat": "habitat6",
+    "dieta": "Carnívora: peces, cangrejos e insectos",
+    "esperanza_vida": "50 años o más",
+    "peso": "25-50 kg",
+    "estado_conservacion": "Peligro crítico",
+    "destacado": false,
+    "descripcion": {
+      "caracteristicas_fisicas": "Puede alcanzar los 1,8 m de longitud. Tiene el cuerpo aplanado, la cabeza ancha, los ojos muy pequeños y la piel arrugada y marrón.",
+      "comportamiento": "Es nocturna y solitaria. Pasa el día escondida en cuevas o bajo las rocas de los ríos.",
+      "particularidades": "Pertenece a un grupo muy antiguo, considerado un «fósil viviente».",
+      "caracteristicas_especiales": "Respira en gran parte a través de los pliegues de su piel."
+    },
+    "ubicacion": {
+      "zona": "Ríos de montaña del centro y sur de China",
+      "lat": 30.0,
+      "lon": 110.0
+    },
+    "info_habitat": "Vive en ríos de aguas frías, claras y bien oxigenadas, en zonas montañosas de bosques templados.",
+    "galeria": [
+      "img/animal8_1.jpg",
+      "img/animal8_2.jpg",
+      "img/animal8_3.jpg"
+    ],
+    "curiosidades": [
+      "Pertenece a un linaje de anfibios que existe desde hace más de cien millones de años.",
+      "Detecta a sus presas por las vibraciones del agua más que por la vista."
+    ],
+    "amenazas": "Caza ilegal para consumo, cría intensiva, contaminación y destrucción de los ríos.",
+    "medidas": "Protección legal, programas de cría y repoblación y conservación de los ríos de montaña."
+  },
+  {
+    "id": "animal9",
+    "nombre": "Elefante africano de sabana",
+    "nombre_cientifico": "Loxodonta africana",
+    "categoria": "Mamíferos",
+    "frase": "El gigante que dibuja los caminos de la sabana",
+    "foto": "img/animal9.jpg",
+    "habitat": "habitat3",
+    "dieta": "Herbívora: hierba, hojas, corteza y frutos (hasta 150 kg/día)",
+    "esperanza_vida": "60-70 años",
+    "peso": "3.000-6.000 kg",
+    "estado_conservacion": "En peligro",
+    "destacado": false,
+    "descripcion": {
+      "caracteristicas_fisicas": "Es el mayor animal terrestre. Tiene grandes orejas con forma de África, colmillos de marfil y una trompa muy hábil.",
+      "comportamiento": "Vive en manadas lideradas por una hembra anciana, la matriarca. Los machos adultos suelen vivir solos o en pequeños grupos.",
+      "particularidades": "Modifica el paisaje: abre caminos, excava pozos y dispersa semillas.",
+      "caracteristicas_especiales": "Se comunica con sonidos de muy baja frecuencia que recorren varios kilómetros."
+    },
+    "ubicacion": {
+      "zona": "África subsahariana (por ejemplo, Tanzania)",
+      "lat": -2.3,
+      "lon": 34.8
+    },
+    "info_habitat": "Habita en sabanas y praderas abiertas con árboles dispersos y puntos de agua.",
+    "galeria": [
+      "img/animal9_1.jpg",
+      "img/animal9_2.jpg",
+      "img/animal9_3.jpg"
+    ],
+    "curiosidades": [
+      "Sus orejas le ayudan a regular la temperatura del cuerpo.",
+      "Su trompa tiene decenas de miles de músculos y tendones."
+    ],
+    "amenazas": "Caza furtiva por el marfil, pérdida de hábitat y conflictos con las personas.",
+    "medidas": "Patrullas antifurtivas, corredores ecológicos y prohibición del comercio de marfil."
+  },
+  {
+    "id": "animal10",
+    "nombre": "Diablo espinoso",
+    "nombre_cientifico": "Moloch horridus",
+    "categoria": "Reptiles",
+    "frase": "El lagarto que bebe con la piel",
+    "foto": "img/animal10.jpg",
+    "habitat": "habitat2",
+    "dieta": "Insectívora: casi exclusivamente hormigas",
+    "esperanza_vida": "15-20 años",
+    "peso": "40-100 g",
+    "estado_conservacion": "Preocupación menor",
+    "destacado": true,
+    "descripcion": {
+      "caracteristicas_fisicas": "Mide unos 20 cm. Su cuerpo está cubierto de espinas cónicas y cambia de color entre el amarillo, el marrón y el rojizo.",
+      "comportamiento": "Camina despacio y se queda quieto para pasar desapercibido. Come cientos de hormigas en cada comida.",
+      "particularidades": "Se alimenta de hormigas a un ritmo asombroso.",
+      "caracteristicas_especiales": "Tiene una falsa cabeza en la nuca para confundir a los depredadores."
+    },
+    "ubicacion": {
+      "zona": "Desiertos del centro de Australia",
+      "lat": -25.0,
+      "lon": 134.0
+    },
+    "info_habitat": "Vive en desiertos de arena roja y matorrales áridos con muy poca lluvia.",
+    "galeria": [
+      "img/animal10_1.jpg",
+      "img/animal10_2.jpg",
+      "img/animal10_3.jpg"
+    ],
+    "curiosidades": [
+      "Los surcos de su piel conducen el agua hasta su boca.",
+      "Cambia de color según la temperatura y la luz."
+    ],
+    "amenazas": "Captura para el comercio de mascotas, incendios y alteración de su hábitat.",
+    "medidas": "Control del comercio de fauna y protección de zonas áridas."
+  },
+  {
+    "id": "animal11",
+    "nombre": "Albatros errante",
+    "nombre_cientifico": "Diomedea exulans",
+    "categoria": "Aves",
+    "frase": "El rey del viento: envergadura récord",
+    "foto": "img/animal11.jpg",
+    "habitat": "habitat5",
+    "dieta": "Carnívora: calamares, peces y carroña",
+    "esperanza_vida": "50 años o más",
+    "peso": "6-12 kg",
+    "estado_conservacion": "Vulnerable",
+    "destacado": false,
+    "descripcion": {
+      "caracteristicas_fisicas": "Plumaje blanco con alas largas y estrechas que pueden superar los 3 m de envergadura, y un gran pico rosado.",
+      "comportamiento": "Pasa la mayor parte de su vida volando sobre el mar y solo toca tierra para reproducirse.",
+      "particularidades": "Tiene la mayor envergadura de todas las aves vivas.",
+      "caracteristicas_especiales": "Planea durante horas sin apenas batir las alas."
+    },
+    "ubicacion": {
+      "zona": "Océano Austral",
+      "lat": -54.3,
+      "lon": -36.7
+    },
+    "info_habitat": "Vive en mar abierto del hemisferio sur y anida en islas remotas y ventosas.",
+    "galeria": [
+      "img/animal11_1.jpg",
+      "img/animal11_2.jpg",
+      "img/animal11_3.jpg"
+    ],
+    "curiosidades": [
+      "Puede recorrer decenas de miles de kilómetros en un solo año.",
+      "Forma parejas que suelen durar muchos años."
+    ],
+    "amenazas": "Captura accidental en palangres de pesca, contaminación por plásticos y cambio climático.",
+    "medidas": "Líneas de pesca con medidas de seguridad y protección de las islas de cría."
+  },
+  {
+    "id": "animal12",
+    "nombre": "Rana del desierto",
+    "nombre_cientifico": "Cyclorana platycephala",
+    "categoria": "Anfibios",
+    "frase": "La rana que se entierra para esperar la lluvia",
+    "foto": "img/animal12.jpg",
+    "habitat": "habitat2",
+    "dieta": "Insectívora: insectos y otros invertebrados",
+    "esperanza_vida": "5-10 años",
+    "peso": "20-30 g",
+    "estado_conservacion": "Preocupación menor",
+    "destacado": false,
+    "descripcion": {
+      "caracteristicas_fisicas": "Es una rana robusta de unos 7 cm con la cabeza ancha y aplanada y la piel de color verde oliva o marrón.",
+      "comportamiento": "Pasa buena parte del año enterrada bajo el suelo y sale de noche tras fuertes lluvias para alimentarse y reproducirse.",
+      "particularidades": "Almacena agua en la vejiga y en los tejidos del cuerpo.",
+      "caracteristicas_especiales": "Se envuelve en un capullo hecho con su propia piel para no deshidratarse."
+    },
+    "ubicacion": {
+      "zona": "Interior de Australia",
+      "lat": -23.0,
+      "lon": 144.0
+    },
+    "info_habitat": "Vive en llanuras áridas y semiáridas donde las lluvias son escasas e irregulares.",
+    "galeria": [
+      "img/animal12_1.jpg",
+      "img/animal12_2.jpg",
+      "img/animal12_3.jpg"
+    ],
+    "curiosidades": [
+      "Puede pasar uno o varios años bajo tierra esperando a la lluvia.",
+      "Algunos pueblos aborígenes la desenterraban para beber el agua que almacena."
+    ],
+    "amenazas": "Cambios en el uso del suelo y sequías prolongadas.",
+    "medidas": "Conservación de las zonas semiáridas y seguimiento de poblaciones."
+  },
+  {
+    "id": "animal13",
+    "nombre": "Fennec",
+    "nombre_cientifico": "Vulpes zerda",
+    "categoria": "Mamíferos",
+    "frase": "El zorro de las grandes orejas",
+    "foto": "img/animal13.jpg",
+    "habitat": "habitat2",
+    "dieta": "Omnívora: insectos, pequeños roedores y frutos",
+    "esperanza_vida": "10-14 años",
+    "peso": "1-1,5 kg",
+    "estado_conservacion": "Preocupación menor",
+    "destacado": true,
+    "descripcion": {
+      "caracteristicas_fisicas": "Es el zorro más pequeño del mundo. Tiene orejas enormes de hasta 15 cm, pelaje color arena y plantas de las patas cubiertas de pelo.",
+      "comportamiento": "Es nocturno y vive en grupos familiares. Excava madrigueras en la arena para refugiarse del calor.",
+      "particularidades": "Es capaz de sobrevivir con muy poca agua.",
+      "caracteristicas_especiales": "Sus orejas disipan el calor y le permiten oír a sus presas bajo la arena."
+    },
+    "ubicacion": {
+      "zona": "Desierto del Sahara (norte de África)",
+      "lat": 25.0,
+      "lon": 5.0
+    },
+    "info_habitat": "Vive en dunas y zonas arenosas del Sahara y otros desiertos del norte de África.",
+    "galeria": [
+      "img/animal13_1.jpg",
+      "img/animal13_2.jpg",
+      "img/animal13_3.jpg"
+    ],
+    "curiosidades": [
+      "Las plantas de sus patas están cubiertas de pelo para no quemarse en la arena.",
+      "Puede saltar más de medio metro de altura."
+    ],
+    "amenazas": "Captura para el comercio de mascotas y pérdida de hábitat.",
+    "medidas": "Control del comercio ilegal y protección de zonas desérticas."
+  },
+  {
+    "id": "animal14",
+    "nombre": "Camaleón pantera",
+    "nombre_cientifico": "Furcifer pardalis",
+    "categoria": "Reptiles",
+    "frase": "El maestro del cambio de color",
+    "foto": "img/animal14.jpg",
+    "habitat": "habitat1",
+    "dieta": "Insectívora: grillos, moscas y saltamontes",
+    "esperanza_vida": "5-6 años",
+    "peso": "100-190 g",
+    "estado_conservacion": "Preocupación menor",
+    "destacado": false,
+    "descripcion": {
+      "caracteristicas_fisicas": "Los machos miden hasta unos 50 cm y lucen colores azules, rojos y verdes. Tienen la cola prensil y los pies en forma de pinza.",
+      "comportamiento": "Es solitario y territorial. Se mueve despacio por ramas y arbustos y caza con su larga lengua.",
+      "particularidades": "Cambia de color para comunicarse, no solo para camuflarse.",
+      "caracteristicas_especiales": "Mueve cada ojo de forma independiente y casi ve en 360 grados."
+    },
+    "ubicacion": {
+      "zona": "Norte y este de Madagascar",
+      "lat": -13.4,
+      "lon": 49.7
+    },
+    "info_habitat": "Vive en bosques húmedos, matorrales y zonas costeras de Madagascar.",
+    "galeria": [
+      "img/animal14_1.jpg",
+      "img/animal14_2.jpg",
+      "img/animal14_3.jpg"
+    ],
+    "curiosidades": [
+      "Su lengua puede ser más larga que su propio cuerpo.",
+      "Cambia de color según su estado de ánimo, la temperatura y la luz."
+    ],
+    "amenazas": "Deforestación y captura para el comercio de mascotas.",
+    "medidas": "Cupos de exportación y protección de los bosques de Madagascar."
+  },
+  {
+    "id": "animal15",
+    "nombre": "Ave secretario",
+    "nombre_cientifico": "Sagittarius serpentarius",
+    "categoria": "Aves",
+    "frase": "La cazadora de serpientes de largas patas",
+    "foto": "img/animal15.jpg",
+    "habitat": "habitat3",
+    "dieta": "Carnívora: serpientes, roedores e insectos",
+    "esperanza_vida": "10-15 años",
+    "peso": "2,3-4,3 kg",
+    "estado_conservacion": "En peligro",
+    "destacado": false,
+    "descripcion": {
+      "caracteristicas_fisicas": "Tiene patas muy largas, plumas negras en forma de pluma en la nuca y la cara rojiza.",
+      "comportamiento": "Caza caminando por la sabana, a veces decenas de kilómetros al día, y pisotea a sus presas.",
+      "particularidades": "Es una rapaz que caza principalmente a pie.",
+      "caracteristicas_especiales": "Sus patadas son rapidísimas y le permiten matar serpientes venenosas."
+    },
+    "ubicacion": {
+      "zona": "Sabanas de África subsahariana",
+      "lat": 0.0,
+      "lon": 37.0
+    },
+    "info_habitat": "Vive en praderas y sabanas abiertas con hierba baja.",
+    "galeria": [
+      "img/animal15_1.jpg",
+      "img/animal15_2.jpg",
+      "img/animal15_3.jpg"
+    ],
+    "curiosidades": [
+      "Puede caminar decenas de kilómetros en un solo día.",
+      "Pisa y golpea a sus presas con una fuerza sorprendente."
+    ],
+    "amenazas": "Pérdida de pastizales, uso de pesticidas y electrocución en tendidos eléctricos.",
+    "medidas": "Protección de sabanas y áreas de cría y seguimiento de poblaciones."
+  },
+  {
+    "id": "animal16",
+    "nombre": "Rana toro africana",
+    "nombre_cientifico": "Pyxicephalus adspersus",
+    "categoria": "Anfibios",
+    "frase": "La rana gigante que cuida a sus renacuajos",
+    "foto": "img/animal16.jpg",
+    "habitat": "habitat3",
+    "dieta": "Carnívora: insectos, roedores y otras ranas",
+    "esperanza_vida": "20-35 años",
+    "peso": "1-1,4 kg",
+    "estado_conservacion": "Preocupación menor",
+    "destacado": false,
+    "descripcion": {
+      "caracteristicas_fisicas": "Es una de las ranas más grandes de África. Tiene el cuerpo robusto, la piel verde oliva y una cabeza muy ancha.",
+      "comportamiento": "Pasa la estación seca enterrada y emerge con las primeras lluvias para reproducirse.",
+      "particularidades": "Los machos cuidan activamente a su descendencia.",
+      "caracteristicas_especiales": "Tiene pequeñas protuberancias óseas en la mandíbula que usa para morder."
+    },
+    "ubicacion": {
+      "zona": "Sabanas del sur de África",
+      "lat": -25.0,
+      "lon": 28.0
+    },
+    "info_habitat": "Vive en sabanas y praderas con charcas temporales que se llenan durante la estación húmeda.",
+    "galeria": [
+      "img/animal16_1.jpg",
+      "img/animal16_2.jpg",
+      "img/animal16_3.jpg"
+    ],
+    "curiosidades": [
+      "El macho excava canales para liberar a los renacuajes de charcas que se secan.",
+      "Puede pasar meses enterrada dentro de un capullo."
+    ],
+    "amenazas": "Pérdida de hábitat, captura para consumo y uso de pesticidas.",
+    "medidas": "Protección de humedales temporales y áreas naturales."
+  }
+]
