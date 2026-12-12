@@ -1,0 +1,78 @@
+[
+  {
+    "id": "habitat1",
+    "nombre": "Selvas tropicales",
+    "foto": "img/habitat1.jpg",
+    "descripcion": "Bosques densos y exuberantes que albergan más de la mitad de las especies terrestres del planeta. Tienen varios estratos de vegetación, desde el suelo hasta las copas de los árboles.",
+    "localizacion": "Amazonia, cuenca del Congo y Sudeste Asiático",
+    "clima": "Cálido y muy húmedo todo el año, con temperaturas de 25-27 ºC y lluvias abundantes.",
+    "animales": [
+      "animal1",
+      "animal4",
+      "animal14"
+    ]
+  },
+  {
+    "id": "habitat2",
+    "nombre": "Desiertos",
+    "foto": "img/habitat2.jpg",
+    "descripcion": "Zonas áridas con escasa vegetación donde la vida se ha adaptado a la falta de agua. Pueden ser de arena, de roca o fríos.",
+    "localizacion": "Sahara, desierto de Arabia, Gobi, desiertos de Australia",
+    "clima": "Árido, con menos de 250 mm de lluvia al año y grandes diferencias de temperatura entre el día y la noche.",
+    "animales": [
+      "animal10",
+      "animal12",
+      "animal13"
+    ]
+  },
+  {
+    "id": "habitat3",
+    "nombre": "Sabanas",
+    "foto": "img/habitat3.jpg",
+    "descripcion": "Extensas praderas con árboles dispersos y grandes manadas de herbívoros acompañadas de sus depredadores.",
+    "localizacion": "África oriental y austral, Australia, Sudamérica e Indonesia",
+    "clima": "Cálido, con una estación seca y otra de lluvias bien marcadas.",
+    "animales": [
+      "animal2",
+      "animal9",
+      "animal15",
+      "animal16"
+    ]
+  },
+  {
+    "id": "habitat4",
+    "nombre": "Regiones polares",
+    "foto": "img/habitat4.jpg",
+    "descripcion": "Territorios helados del Ártico y la Antártida, cubiertos de nieve y hielo gran parte del año, con una fauna adaptada al frío extremo.",
+    "localizacion": "Ártico y Antártida",
+    "clima": "Muy frío, con inviernos oscuros y temperaturas que pueden bajar de -50 ºC.",
+    "animales": [
+      "animal5",
+      "animal7"
+    ]
+  },
+  {
+    "id": "habitat5",
+    "nombre": "Océanos y arrecifes",
+    "foto": "img/habitat5.jpg",
+    "descripcion": "Gran ecosistema que cubre la mayor parte del planeta. Los arrecifes de coral son una de las zonas con más biodiversidad.",
+    "localizacion": "Océanos Atlántico, Pacífico, Índico, Ártico y Austral",
+    "clima": "Variable según la latitud y la profundidad: aguas cálidas en los trópicos y muy frías en los polos.",
+    "animales": [
+      "animal6",
+      "animal11"
+    ]
+  },
+  {
+    "id": "habitat6",
+    "nombre": "Bosques templados",
+    "foto": "img/habitat6.jpg",
+    "descripcion": "Bosques de árboles de hoja caduca y perenne con estaciones bien diferenciadas, que ofrecen refugio a numerosas especies.",
+    "localizacion": "Europa, Asia oriental, Norteamérica, Nueva Zelanda y sur de Sudamérica",
+    "clima": "Templado y húmedo, con cuatro estaciones y lluvias repartidas durante el año.",
+    "animales": [
+      "animal3",
+      "animal8"
+    ]
+  }
+]

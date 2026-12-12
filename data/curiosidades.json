@@ -1,0 +1,86 @@
+[
+  {
+    "id": "curiosidad1",
+    "tipo": "habilidad",
+    "titulo": "Ojos independientes",
+    "texto": "El camaleón puede mover cada ojo de forma independiente y casi ver en 360 grados sin girar la cabeza.",
+    "foto": "img/curiosidad1.jpg"
+  },
+  {
+    "id": "curiosidad2",
+    "tipo": "alimentacion",
+    "titulo": "Una dieta de esponjas",
+    "texto": "La tortuga carey se alimenta sobre todo de esponjas marinas, que son tóxicas o con espículas de vidrio para casi cualquier otro animal.",
+    "foto": "img/curiosidad2.jpg"
+  },
+  {
+    "id": "curiosidad3",
+    "tipo": "comportamiento",
+    "titulo": "Abrazados contra el frío",
+    "texto": "Los pingüinos emperador forman grandes grupos y rotan de posición para que todos pasen por el centro, donde hace más calor.",
+    "foto": "img/curiosidad3.jpg"
+  },
+  {
+    "id": "curiosidad4",
+    "tipo": "habilidad",
+    "titulo": "Volar sin batir las alas",
+    "texto": "El albatros errante aprovecha el viento para planear durante horas y recorrer miles de kilómetros sin apenas batir las alas.",
+    "foto": "img/curiosidad4.jpg"
+  },
+  {
+    "id": "curiosidad5",
+    "tipo": "alimentacion",
+    "titulo": "Cientos de hormigas de una vez",
+    "texto": "El diablo espinoso puede comer cientos de hormigas en una sola comida, lamiéndolas una a una con su lengua.",
+    "foto": "img/curiosidad5.jpg"
+  },
+  {
+    "id": "curiosidad6",
+    "tipo": "comportamiento",
+    "titulo": "Una cama nueva cada noche",
+    "texto": "El orangután construye cada noche un nido nuevo con ramas y hojas en lo alto de los árboles.",
+    "foto": "img/curiosidad6.jpg"
+  },
+  {
+    "id": "curiosidad7",
+    "tipo": "habilidad",
+    "titulo": "La patada más rápida",
+    "texto": "El ave secretario ataca a las serpientes con patadas rapidísimas que suelen ser mortales.",
+    "foto": "img/curiosidad7.jpg"
+  },
+  {
+    "id": "curiosidad8",
+    "tipo": "alimentacion",
+    "titulo": "Un banquete gigante",
+    "texto": "Un dragón de Komodo puede comer en una sola vez una cantidad de carne equivalente a gran parte de su propio peso.",
+    "foto": "img/curiosidad8.jpg"
+  },
+  {
+    "id": "curiosidad9",
+    "tipo": "comportamiento",
+    "titulo": "Un padre protector",
+    "texto": "El macho de la rana toro africana vigila los renacuajes y excava canales para liberarlos si la charca se seca.",
+    "foto": "img/curiosidad9.jpg"
+  },
+  {
+    "id": "curiosidad10",
+    "tipo": "habilidad",
+    "titulo": "Mensajes que viajan kilómetros",
+    "texto": "Los elefantes se comunican con sonidos de muy baja frecuencia que pueden oírse a varios kilómetros de distancia.",
+    "foto": "img/curiosidad10.jpg"
+  },
+  {
+    "id": "curiosidad11",
+    "tipo": "alimentacion",
+    "titulo": "Veneno que viene del menú",
+    "texto": "La rana venenosa dorada obtiene su veneno de los insectos que come; si se alimenta de otra dieta, deja de ser tóxica.",
+    "foto": "img/curiosidad11.jpg"
+  },
+  {
+    "id": "curiosidad12",
+    "tipo": "comportamiento",
+    "titulo": "El rugido del loro",
+    "texto": "Los machos de kakapo emiten un sonido grave y profundo desde zonas elevadas para atraer a las hembras.",
+    "foto": "img/curiosidad12.jpg"
+  }
+]

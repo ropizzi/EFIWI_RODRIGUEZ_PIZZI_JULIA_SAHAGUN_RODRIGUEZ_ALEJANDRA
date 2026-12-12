@@ -1,0 +1,112 @@
+[
+  {
+    "id": "pregunta1",
+    "pregunta": "¿Cuál es el lagarto más grande del mundo?",
+    "opciones": [
+      "Iguana marina",
+      "Dragón de Komodo",
+      "Monitor del Nilo"
+    ],
+    "correcta": 1,
+    "explicacion": "El dragón de Komodo supera los 2,5 m de longitud y es el mayor lagarto que existe."
+  },
+  {
+    "id": "pregunta2",
+    "pregunta": "¿Qué ave es un loro nocturno que no puede volar?",
+    "opciones": [
+      "Cacatúa",
+      "Guacamayo",
+      "Kakapo"
+    ],
+    "correcta": 2,
+    "explicacion": "El kakapo, de Nueva Zelanda, es el único loro que no vuela y también el más pesado."
+  },
+  {
+    "id": "pregunta3",
+    "pregunta": "¿Cómo consigue beber agua el diablo espinoso?",
+    "opciones": [
+      "Su piel conduce el agua hasta la boca",
+      "Bebe de las flores",
+      "Guarda agua en una joroba"
+    ],
+    "correcta": 0,
+    "explicacion": "Los surcos entre sus espinas canalizan el agua por capilaridad hasta su boca."
+  },
+  {
+    "id": "pregunta4",
+    "pregunta": "¿Qué significa «orangután» en malayo?",
+    "opciones": [
+      "Mono rojo",
+      "Persona del bosque",
+      "Rey de la selva"
+    ],
+    "correcta": 1,
+    "explicacion": "Procede del malayo y significa «persona del bosque»."
+  },
+  {
+    "id": "pregunta5",
+    "pregunta": "¿Qué animal incuba su huevo sobre las patas durante el invierno antártico?",
+    "opciones": [
+      "Oso polar",
+      "Albatros errante",
+      "Pingüino emperador"
+    ],
+    "correcta": 2,
+    "explicacion": "El macho del pingüino emperador incuba el huevo sobre sus patas durante unos dos meses sin comer."
+  },
+  {
+    "id": "pregunta6",
+    "pregunta": "¿Cuál es el anfibio más grande del mundo?",
+    "opciones": [
+      "Salamandra gigante china",
+      "Rana Goliat",
+      "Sapo común"
+    ],
+    "correcta": 0,
+    "explicacion": "La salamandra gigante china puede medir hasta 1,8 m, más que ninguna rana."
+  },
+  {
+    "id": "pregunta7",
+    "pregunta": "¿De dónde obtiene su veneno la rana venenosa dorada?",
+    "opciones": [
+      "Lo fabrica sola desde que nace",
+      "De los insectos que come",
+      "De las plantas que toca"
+    ],
+    "correcta": 1,
+    "explicacion": "Su toxicidad procede de su dieta: en cautividad, sin esos insectos, pierde el veneno."
+  },
+  {
+    "id": "pregunta8",
+    "pregunta": "¿Para qué sirven las enormes orejas del fennec?",
+    "opciones": [
+      "Para nadar mejor",
+      "Para almacenar grasa",
+      "Para disipar calor y oír a sus presas"
+    ],
+    "correcta": 2,
+    "explicacion": "Sus grandes orejas liberan calor y le permiten oír animales bajo la arena."
+  },
+  {
+    "id": "pregunta9",
+    "pregunta": "¿Qué come principalmente la tortuga carey?",
+    "opciones": [
+      "Esponjas marinas",
+      "Medusas",
+      "Algas"
+    ],
+    "correcta": 0,
+    "explicacion": "Se alimenta sobre todo de esponjas, lo que ayuda a mantener sanos los arrecifes."
+  },
+  {
+    "id": "pregunta10",
+    "pregunta": "¿Qué ave tiene la mayor envergadura de alas?",
+    "opciones": [
+      "Cóndor andino",
+      "Albatros errante",
+      "Águila real"
+    ],
+    "correcta": 1,
+    "explicacion": "El albatros errante puede superar los 3 m de envergadura, la mayor entre las aves actuales."
+  }
+]

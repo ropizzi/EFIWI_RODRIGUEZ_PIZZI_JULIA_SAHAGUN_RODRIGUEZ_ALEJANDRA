@@ -1,0 +1,20 @@
+{
+  "presentacion": "La conservación animal reúne todas las acciones para proteger a las especies amenazadas y los lugares donde viven. Cada especie cumple una función en su ecosistema, y su desaparición afecta a muchas otras. Gracias a la investigación, la protección de espacios naturales y la colaboración de las personas, algunas especies han vuelto a recuperarse.",
+  "proyectos": [
+    {
+      "id": "proyecto1",
+      "titulo": "Recuperación del kakapo",
+      "texto": "En 1995 quedaban unos 51 kakapos. Gracias a un programa en el que se vigila a cada ejemplar, se trasladan a islas sin depredadores y se ayuda a criar a los pollos, hoy superan los 240."
+    },
+    {
+      "id": "proyecto2",
+      "titulo": "Rescate y reintroducción de orangutanes",
+      "texto": "Varios centros de Borneo rescatan orangutanes huérfanos o heridos, los rehabilitan y, cuando están preparados, los devuelven a bosques protegidos."
+    },
+    {
+      "id": "proyecto3",
+      "titulo": "Guardianes de los nidos de tortugas",
+      "texto": "Voluntarios y equipos de vigilancia patrullan las playas para proteger los nidos de tortugas marinas de depredadores y saqueadores, y trasladan los huevos a viveros seguros cuando es necesario."
+    }
+  ]
+}
