@@ -1,0 +1,107 @@
+/* Identidad: fondos blancos, verdes suaves, beige y tierra; tarjetas redondeadas */
+body { background: #fff; color: #3b3a33; font-family: system-ui, sans-serif; }
+.cabecera { background: #f5f1e8; border-bottom: 1px solid #e3dccb; position: sticky; top: 0; z-index: 50; }
+.logo-nav { height: 32px; width: auto; }
+.nombre-web { font-weight: 700; color: #5b4a36; }
+.contenedor { width: 90%; max-width: 1100px; margin: 20px auto; }
+.intro { text-align: center; margin: 20px 0; }
+.intro h1, .intro h2 { font-size: 2.5em; font-weight: 700; color: #5b4a36; margin: 0; }
+.intro h1 { font-family: "Gloock", serif; font-weight: 400; color:black;}
+.frase { font-size: 1.1em; margin: 10px 0; }
+.logo-grande { width: 90px; margin: 0 auto; }
+h2 { font-size: 1.5em; font-weight: 700; margin: 20px 0 10px; }
+h3 { font-size: 1.2em; font-weight: 700; margin: 15px 0 5px; }
+h4 { font-weight: 700; margin-top: 10px; }
+
+/* Filtros */
+.pildoras { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 10px; }
+.pildora { padding: 4px 16px; border-radius: 20px; border: 1px solid #ccc; cursor: pointer; }
+.pildora[data-cat="Mamíferos"] { background: #fbe3ea; }
+.pildora[data-cat="Reptiles"]  { background: #e0f0e3; }
+.pildora[data-cat="Aves"]      { background: #fde7d3; }
+.pildora[data-cat="Anfibios"]  { background: #dcebf8; }
+.pildora.menu-active { outline: 2px solid #5b4a36; font-weight: 700; }
+
+/* Tarjetas */
+.grid-noticias { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.noticia { border: 1px solid #e3dccb; border-radius: 14px; overflow: hidden; background: #fff; }
+.noticia-img { height: 160px; background: #f5f1e8; }
+.noticia-img img { width: 100%; height: 100%; object-fit: cover; }
+.noticia-cuerpo { padding: 12px; }
+.noticia-titulo { font-size: 1.1em; font-weight: 700; margin: 6px 0; }
+.meta { font-size: .85em; color: #777; }
+.badge-cat { display: inline-block; padding: 2px 10px; border-radius: 10px; font-size: .8em; background: #f5f1e8; }
+.btn-ver { display: inline-block; margin-top: 8px; padding: 4px 14px; border: 1px solid #5b4a36; border-radius: 8px; cursor: pointer; }
+.btn-ver:hover { background: #5b4a36; color: #fff; }
+
+/* Colores por categoría: rosa, verde, naranja, azul */
+.cat-mamiferos .noticia-img, .cat-mamiferos .badge-cat, .badge-cat.cat-mamiferos { background: #fbe3ea; }
+.cat-reptiles  .noticia-img, .cat-reptiles  .badge-cat, .badge-cat.cat-reptiles  { background: #e0f0e3; }
+.cat-aves      .noticia-img, .cat-aves      .badge-cat, .badge-cat.cat-aves      { background: #fde7d3; }
+.cat-anfibios  .noticia-img, .cat-anfibios  .badge-cat, .badge-cat.cat-anfibios  { background: #dcebf8; }
+
+/* Ficha */
+.identificacion { margin: 15px 0; }
+.identificacion h1 {font-size: 2.5em;font-weight: 700;color: #5b4a36;margin: 10px 0;}
+.foto-principal { width: 100%; max-height: 420px; object-fit: cover; border-radius: 14px; }
+.display-box { background: #f5f1e8; border-radius: 14px; padding: 14px; margin: 15px 0; }
+.display-box dt { font-weight: 700; }
+.display-box dd { margin-bottom: 8px; }
+.galeria { display: flex; gap: 10px; flex-wrap: wrap; }
+.galeria { justify-content: center; }
+.galeria img { width: 75%; height: auto; border-radius: 10px; }
+
+/* Mapas */
+.map-container { height: 300px; border-radius: 14px; position: relative; z-index: 0; }
+.map-grande { height: 550px; }
+.marcador { border-radius: 50%; border: 4px solid #999; object-fit: cover; }
+.marcador-mamiferos { border-color: #e88aa5; }
+.marcador-reptiles  { border-color: #6fae7b; }
+.marcador-aves      { border-color: #f0a35a; }
+.marcador-anfibios  { border-color: #6aa5d8; }
+.popup-animal { text-align: center; }
+.popup-foto { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; margin: 0 auto; }
+
+/* Test */
+.pregunta { border: 1px solid #e3dccb; border-radius: 10px; padding: 10px; margin-bottom: 10px; }
+.pregunta label { display: block; }
+.pregunta.correcta { background: #e0f0e3; }
+.pregunta.incorrecta { background: #fbe3ea; }
+.resultado { font-weight: 700; margin: 10px 0; }
+#btn-reiniciar { margin-left: 8px; }
+
+/* Estado de conservación */
+.badge-estado { display: inline-block; padding: 2px 10px; border-radius: 10px; font-size: .8em; color: #fff; }
+.estado-critico { background: #b3261e; }
+.estado-peligro { background: #ff9a42; }
+.estado-vulnerable { background: #f5c64f; }
+.estado-casi { background: #87b472; }
+.estado-menor { background: #4a8f5a; }
+
+footer { background: #f5f1e8; text-align: center; padding: 15px; margin-top: 30px; }
+
+/* Placeholders de imagen */
+.noticia-img { position: relative; display: flex; align-items: center; justify-content: center; font-size: 2.5em; color: #bbb; }
+.noticia-img img { position: absolute; inset: 0; }
+.foto-principal { background: #f5f1e8; min-height: 200px; }
+.galeria img { background: #f5f1e8; min-height: 100px; }
+.marcador { background: #f5f1e8; }
+#ficha ul { list-style: disc; padding-left: 20px; }
+
+/* Página única: scroll suave, secciones seguidas y ficha de hábitat */
+html { scroll-behavior: smooth; }
+.zona, .detalle { scroll-margin-top: 80px; }
+.zona { margin-bottom: 60px; }
+.detalle { border: 1px solid #e3dccb; border-radius: 14px; padding: 14px; margin-top: 20px; }
+
+/* Hábitats: 2 tarjetas por fila en móvil y tablet, 3 en ordenador */
+#lista-habitats { grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 1024px) { #lista-habitats { grid-template-columns: repeat(3, 1fr); } }
+
+/* Menú desplegable en tablet y móvil (menos de 1024px). En ordenador se ve el menú horizontal */
+@media (max-width: 1279px) {
+  .cabecera .collapse-title { padding: .5rem; }
+  .cabecera .menu-movil { display: none; position: absolute; top: 100%; left: 0; width: 100%; padding: 0 1rem 1rem; background: #f5f1e8; border-bottom: 1px solid #e3dccb; }
+  #navbar-1-toggle:checked ~ .menu-movil { display: block; }
+  #buscador { width: 100%; max-width: 10rem; }
+}
