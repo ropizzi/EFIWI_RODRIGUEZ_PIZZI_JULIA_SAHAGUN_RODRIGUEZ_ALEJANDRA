@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <title>Fauna - Descubre el mundo animal</title>
+    <meta charset="UTF-8">
+    <meta name="description" content="Descubre el fascinante mundo de los animales más extraordinarios del planeta">
+    <meta name="keywords" content="fauna, animales, hábitats, conservación">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3/dist/tabler-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gloock&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="js/leaflet.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animales.js"></script>
+    <script src="js/mapa.js"></script>
+    <script src="js/habitats.js"></script>
+    <script src="js/conservacion.js"></script>
+    <script src="js/curiosidades.js"></script>
+</head>
+<body>
+    <header class="cabecera w-full">
+        <input id="navbar-1-toggle" class="peer hidden" type="checkbox" />
+        <label for="navbar-1-toggle" class="fixed inset-0 hidden max-xl:peer-checked:block"></label>
+        <div class="collapse-title navbar">
+            <div class="navbar-start">
+                <label for="navbar-1-toggle" class="btn btn-ghost xl:hidden">
+                    <svg aria-label="Menú" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /></svg>
+                </label>
+                <a href="#inicio" class="btn btn-ghost">
+                    <img src="img/logo.png" alt="Logo FAUNA" class="logo-nav">
+                    <span class="nombre-web">fauna</span>
+                </a>
+            </div>
+            <nav class="navbar-center hidden lg:flex"><ul class="menu menu-horizontal px-1"><li><a href="#inicio" class="nav-seccion menu-active">Inicio</a></li><li><a href="#animales" class="nav-seccion">Animales</a></li><li><a href="#mapa" class="nav-seccion">Mapa animal</a></li><li><a href="#habitats" class="nav-seccion">Hábitats</a></li><li><a href="#curiosidades" class="nav-seccion">Curiosidades</a></li><li><a href="#conservacion" class="nav-seccion">Conservación</a></li></ul></nav>
+            <div class="navbar-end"><input type="text" id="buscador" placeholder="Buscar animal" class="input w-40 xl:w-64" /></div>
+        </div>
+        <div class="menu-movil xl:hidden z-1"><ul class="menu"><li><a href="#inicio" class="nav-seccion menu-active">Inicio</a></li><li><a href="#animales" class="nav-seccion">Animales</a></li><li><a href="#mapa" class="nav-seccion">Mapa animal</a></li><li><a href="#habitats" class="nav-seccion">Hábitats</a></li><li><a href="#curiosidades" class="nav-seccion">Curiosidades</a></li><li><a href="#conservacion" class="nav-seccion">Conservación</a></li></ul></div>
+    </header>
+    <main class="contenedor">
+
+        <!-- INICIO -->
+        <section id="inicio" class="zona">
+            <section class="intro">
+                <img src="img/logo.png" alt="Logo FAUNA" class="logo-grande">
+                <h1>FAUNA</h1>
+                <p class="frase">Descubre el fascinante mundo de los animales más extraordinarios del planeta</p>
+                <div class="pildoras"><button class="filtro-cat pildora menu-active" data-cat="Todas">Todas</button><button class="filtro-cat pildora" data-cat="Mamíferos">Mamíferos</button><button class="filtro-cat pildora" data-cat="Reptiles">Reptiles</button><button class="filtro-cat pildora" data-cat="Aves">Aves</button><button class="filtro-cat pildora" data-cat="Anfibios">Anfibios</button></div>
+            </section>
+            <h2>Animales destacados</h2>
+            <p id="contador-destacados"></p>
+            <section id="lista-destacados" class="grid-noticias"><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> </p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article></section>
+        </section>
+
+        <!-- ANIMALES -->
+        <section id="animales" class="zona">
+            <section class="intro">
+                <h2>ANIMALES</h2>
+                <p class="frase">Catálogo completo de animales exóticos</p>
+                <div class="pildoras"><button class="filtro-cat pildora menu-active" data-cat="Todas">Todas</button><button class="filtro-cat pildora" data-cat="Mamíferos">Mamíferos</button><button class="filtro-cat pildora" data-cat="Reptiles">Reptiles</button><button class="filtro-cat pildora" data-cat="Aves">Aves</button><button class="filtro-cat pildora" data-cat="Anfibios">Anfibios</button></div>
+            </section>
+            <p id="contador"></p>
+            <section id="lista-animales" class="grid-noticias"><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article></section>
+        </section>
+
+        <!-- MAPA ANIMAL -->
+        <section id="mapa" class="zona">
+            <section class="intro">
+                <h2>MAPA ANIMAL</h2>
+                <p class="frase">Los animales del catálogo en sus zonas de distribución natural</p>
+                <div class="pildoras"><button class="filtro-cat pildora menu-active" data-cat="Todas">Todas</button><button class="filtro-cat pildora" data-cat="Mamíferos">Mamíferos</button><button class="filtro-cat pildora" data-cat="Reptiles">Reptiles</button><button class="filtro-cat pildora" data-cat="Aves">Aves</button><button class="filtro-cat pildora" data-cat="Anfibios">Anfibios</button></div>
+            </section>
+            <div id="map" class="map-container map-grande"></div>
+        </section>
+
+        <!-- HÁBITATS -->
+        <section id="habitats" class="zona">
+            <section class="intro">
+                <h2>HÁBITATS</h2>
+                <p class="frase">Los diferentes ecosistemas del planeta</p>
+            </section>
+            <section id="lista-habitats" class="grid-noticias"><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article></section>
+
+            <!-- Ficha del hábitat seleccionado (se muestra al pulsar "Ver hábitat") -->
+            <div id="detalle-habitat" class="detalle" style="display:none">
+                <button id="cerrar-habitat" class="btn-ver">&times; Cerrar hábitat</button>
+                <section class="identificacion">
+                    <h2 id="h-nombre">xxxx</h2>
+                    <img id="h-foto" class="foto-principal" alt="Foto del hábitat">
+                </section>
+                <section class="display-box">
+                    <dl>
+                        <dt>Descripción del ecosistema</dt><dd id="h-descripcion">xxxx</dd>
+                        <dt>Localización geográfica</dt><dd id="h-localizacion">xxxx</dd>
+                        <dt>Características del clima</dt><dd id="h-clima">xxxx</dd>
+                    </dl>
+                </section>
+                <h3>Animales que habitan en él</h3>
+                <section id="lista-animales-habitat" class="grid-noticias"></section>
+            </div>
+        </section>
+
+        <!-- CURIOSIDADES -->
+        <section id="curiosidades" class="zona">
+            <section class="intro">
+                <h2>CURIOSIDADES</h2>
+                <p class="frase">Una sección más entretenida y educativa</p>   
+            </section>
+
+            <section id="lista-curiosidades" class="grid-noticias"><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article></section>
+
+            <!-- Popup de foto -->
+            <div id="modal-foto" class="modal">
+                <div class="modal-box">
+                    <h3 id="modal-titulo"></h3>
+                    <img id="modal-img" alt="Foto de la curiosidad">
+                    <div class="modal-action"><button id="cerrar-modal" class="btn">Cerrar</button></div>
+                </div>
+            </div>
+
+            <!-- Test -->
+            <section>
+                <h2>Test: ¿Cuánto sabes sobre animales?</h2>
+                <form id="frm-test">
+                    <div id="preguntas"><fieldset class="pregunta"><legend>xxxx</legend><label><input type="radio" name="x0" value="0"> xxxx</label><label><input type="radio" name="x0" value="1"> xxxx</label><label><input type="radio" name="x0" value="2"> xxxx</label><label><input type="radio" name="x0" value="3"> xxxx</label></fieldset><fieldset class="pregunta"><legend>xxxx</legend><label><input type="radio" name="x1" value="0"> xxxx</label><label><input type="radio" name="x1" value="1"> xxxx</label><label><input type="radio" name="x1" value="2"> xxxx</label><label><input type="radio" name="x1" value="3"> xxxx</label></fieldset><fieldset class="pregunta"><legend>xxxx</legend><label><input type="radio" name="x2" value="0"> xxxx</label><label><input type="radio" name="x2" value="1"> xxxx</label><label><input type="radio" name="x2" value="2"> xxxx</label><label><input type="radio" name="x2" value="3"> xxxx</label></fieldset></div>
+                    <input type="submit" value="Finalizar test" class="btn-ver">
+                    <button type="button" id="btn-reiniciar" class="btn-ver">Reiniciar test</button>
+                </form>
+                <p id="resultado" class="resultado"></p>
+            </section>
+        </section>
+
+        <!-- CONSERVACIÓN -->
+        <section id="conservacion" class="zona">
+            <section class="intro">
+                <h2>CONSERVACIÓN</h2>
+                <p id="presentacion" class="frase">xxxx</p>
+            </section>
+            <h2>Animales amenazados</h2>
+            <section id="lista-conservacion" class="grid-noticias"><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article><article class="noticia"><div class="noticia-img"><i class="ti ti-photo" aria-hidden="true"></i></div><div class="noticia-cuerpo"><span class="badge-cat">xxxx</span><h2 class="noticia-titulo">xxxx</h2><p class="meta"><i class="ti ti-map-pin" aria-hidden="true"></i> xxxx</p><a class="btn-ver" href="#">Ver más</a></div></article></section>
+            <h2>Proyectos de conservación</h2>
+            <section id="lista-proyectos" class="grid-noticias"><article class="noticia"><div class="noticia-cuerpo"><h3 class="noticia-titulo">xxxx</h3><p>xxxx</p></div></article><article class="noticia"><div class="noticia-cuerpo"><h3 class="noticia-titulo">xxxx</h3><p>xxxx</p></div></article><article class="noticia"><div class="noticia-cuerpo"><h3 class="noticia-titulo">xxxx</h3><p>xxxx</p></div></article></section>
+        </section>
+
+    </main>
+    <footer>
+        <p>&copy; 2026 FAUNA - BY Julia &amp; Alejandra</p>
+    </footer>
+</body>
+</html>

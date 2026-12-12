@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <title>Ficha animal - fauna</title>
+    <meta charset="UTF-8">
+    <meta name="description" content="Descubre el fascinante mundo de los animales más extraordinarios del planeta">
+    <meta name="keywords" content="fauna, animales, hábitats, conservación">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3/dist/tabler-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="js/leaflet.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animal.js"></script>
+</head>
+<body>
+    <header class="cabecera w-full">
+        <input id="navbar-1-toggle" class="peer hidden" type="checkbox" />
+        <label for="navbar-1-toggle" class="fixed inset-0 hidden max-xl:peer-checked:block"></label>
+        <div class="collapse-title navbar">
+            <div class="navbar-start">
+                <label for="navbar-1-toggle" class="btn btn-ghost xl:hidden">
+                    <svg aria-label="Menú" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /></svg>
+                </label>
+                <a href="index.html" class="btn btn-ghost">
+                    <img src="img/logo.png" alt="Logo FAUNA" class="logo-nav">
+                    <span class="nombre-web">fauna</span>
+                </a>
+            </div>
+            <nav class="navbar-center hidden xl:flex"><ul class="menu menu-horizontal px-1"><li><a href="index.html#inicio" class="nav-seccion">Inicio</a></li><li><a href="index.html#animales" class="nav-seccion">Animales</a></li><li><a href="index.html#mapa" class="nav-seccion">Mapa animal</a></li><li><a href="index.html#habitats" class="nav-seccion">Hábitats</a></li><li><a href="index.html#curiosidades" class="nav-seccion">Curiosidades</a></li><li><a href="index.html#conservacion" class="nav-seccion">Conservación</a></li></ul></nav>
+            <div class="navbar-end"></div>
+        </div>
+        <div class="menu-movil xl:hidden z-1"><ul class="menu"><li><a href="index.html#inicio" class="nav-seccion">Inicio</a></li><li><a href="index.html#animales" class="nav-seccion">Animales</a></li><li><a href="index.html#mapa" class="nav-seccion">Mapa animal</a></li><li><a href="index.html#habitats" class="nav-seccion">Hábitats</a></li><li><a href="index.html#curiosidades" class="nav-seccion">Curiosidades</a></li><li><a href="index.html#conservacion" class="nav-seccion">Conservación</a></li></ul></div>
+    </header>
+    <main class="contenedor" id="ficha">
+        <a href="index.html#animales" class="btn-ver">&larr; Volver a animales</a>
+
+        <!-- 1. Identificación -->
+        <section class="identificacion">
+            <span id="f-categoria" class="badge-cat">xxxx</span>
+            <h1 id="f-nombre">xxxx</h1>
+            <small id="f-cientifico">xxxx</small>
+            <p id="f-frase">xxxx</p>
+        </section>
+
+        <!-- 2. Fotografía principal -->
+        <section><img id="f-foto" class="foto-principal" alt="Foto principal"></section>
+
+        <!-- 3. Información general (Display Box) -->
+        <section class="display-box">
+            <dl>
+                <dt>Hábitat</dt><dd id="f-habitat">xxxx</dd>
+                <dt>Dieta</dt><dd id="f-dieta">xxxx</dd>
+                <dt>Esperanza de vida</dt><dd id="f-vida">xxxx</dd>
+                <dt>Peso</dt><dd id="f-peso">xxxx</dd>
+                <dt>Estado de conservación</dt><dd id="f-estado">xxxx</dd>
+            </dl>
+        </section>
+
+        <!-- 4. Descripción -->
+        <section>
+            <h3>Descripción</h3>
+            <h4>Características físicas</h4><p id="f-fisicas">xxxx</p>
+            <h4>Comportamiento</h4><p id="f-comportamiento">xxxx</p>
+            <h4>Particularidades</h4><p id="f-particularidades">xxxx</p>
+            <h4>Características especiales</h4><p id="f-especiales">xxxx</p>
+        </section>
+
+        <!-- 5. ¿Dónde vive? -->
+        <section>
+            <h3>¿Dónde vive?</h3>
+            <div id="map-animal" class="map-container"></div>
+            <p id="f-info-habitat">xxxx</p>
+        </section>
+
+        <!-- 6. Galería -->
+        <section>
+            <h3>Galería</h3>
+            <div id="f-galeria" class="galeria"></div>
+        </section>
+
+        <!-- 7. ¿Sabías que...? -->
+        <section>
+            <h3>¿Sabías que...?</h3>
+            <ul id="f-curiosidades"></ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 FAUNA - BY Julia &amp; Alejandra</p>
+    </footer>
+</body>
+</html>
